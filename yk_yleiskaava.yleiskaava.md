@@ -4,7 +4,7 @@ Sarake |             Tyyppi | Kuvaus | Vaadittu
 --------------------------------|------------------------------|-----------|----------
 id                             | uuid                         |  Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622         | kyllä |
 nimi                           | character varying            |  Yleiskaavan nimi, esim. "Kantakaupungin yleiskaava 2017-2021"         | kyllä |
-kaavan_ulkorajaus              | geometry(MultiPolygonZ,3878) |  Monikulmio (polygon) tai moniosainen monikulmio, joka määrittelee kaavan rajauksen eli alueellisen kattavuuden         |          |
+kaavan_ulkorajaus              | geometry(MultiPolygonZ,3878) |  Monikulmio (polygon) tai moniosainen monikulmio, joka määrittelee kaavan rajauksen eli alueellisen kattavuuden. Kolmiulotteiset ja myös moniosaiset geometriat ovat mahdollisia.         |          |
 vaihtoehtoinen_nimi            | character varying            |  Vaihtoehtoinen nimi, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)          |          |
 vireilletulopvm                | date                         |  Kaavan vireilletulopäivämäärä, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)          |          |
 voimaantulopvm                 | date                         |  Päivämäärä, kun kaavasta on tullut lainvoimainen         |          |
