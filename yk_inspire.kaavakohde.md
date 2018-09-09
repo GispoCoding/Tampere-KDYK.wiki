@@ -1,0 +1,1 @@
+Taulu kaavakohde perustuu INSPIRE:n HILUCS Presence - Union -objektiin ja sitä voidaan käyttää, jos kaavaobjektilla on useita kansallisia aluevaraus tyyppejä.
