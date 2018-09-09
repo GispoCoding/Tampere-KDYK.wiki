@@ -5,4 +5,4 @@ Sarake     |      Tyyppi       | Kuvaus | Vaadittu
 id            | uuid              |  Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622      | kyllä
 nro           | character varying |  Diaarinumero      |
 pvm           | date              |  Diaarinumeron luontipäivämäärä      |
-id_yleiskaava | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon tämä yleismääräys liityy      |
+id_yleiskaava | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon diaari_numerot-taulun rivi liityy      |
