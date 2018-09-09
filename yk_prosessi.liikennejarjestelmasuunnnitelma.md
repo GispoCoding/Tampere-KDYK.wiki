@@ -1,4 +1,4 @@
-
+Yleiskaavaan liittyvän liikennejärjestelmäsuunnitelman linkitystiedot
 
 Sarake      |      Tyyppi       | Kuvaus | Vaadittu
 -----------------|-------------------|--------|----------
