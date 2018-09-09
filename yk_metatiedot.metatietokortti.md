@@ -1,7 +1,7 @@
 Metatietokortti, jonka muoto ja sisältö on [JHS 158 Paikkatietoaineistojen ja -palveluiden metatiedot -suosituksen](http://www.jhs-suositukset.fi/suomi/jhs158) mukainen. 
 
 Sarake                |      Tyyppi       | Kuvaus | Vaadittu
---------------------------------------+-------------------+--------+----------
+--------------------------------------|-------------------|--------|----------
 id                                   | uuid              | Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622       | kyllä
 metatiedon_tunnistamistiedot         | character varying | "Metatietoa metatietodokumentista ja metatietoelementtejä, joiden kautta siirrytään muihin metatieto-osioihin"      |
 resurssin_tunnistamistiedot          | character varying | "Resurssin (tietoaineisto tai palvelu) yksilöivät metatiedot ja tietoa muun muassa resurssin sisällöstä ja käyttötarkoituksesta"       |
