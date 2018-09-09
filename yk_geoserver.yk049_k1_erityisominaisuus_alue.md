@@ -1,7 +1,7 @@
 Visualisointia varten tehty näkymä, joka yhdistää tietoja tauluista yk_yleiskaava.kaavaobjekti_alue, yk_yleiskaava.kaavamaarays ja yk_kuvaustekniikka.teema testiaineiston aineistolle, jonka teema on yk049_k1 ja jonka alkup. taulun nimi on k1_erityisominaisuus_polygon.
 
-Sarake         |      Tyyppi       | Kuvaus | Vaadittu
------------------------|-------------------|--------|----------
+Sarake         |      Tyyppi       | Kuvaus
+-----------------------|-------------------|--------
 id                    | uuid              | ID yk_yleiskaava.kaavaobjekti_alue-taulusta       |
 ko_nimi               | character varying | Kaavaobjektin nimi yk_yleiskaava.kaavaobjekti_alue-taulusta      |
 geom                  | geometry(MultiPolygonZ,3878)      |   Geometria yk_yleiskaava.kaavaobjekti_alue-taulusta     |
