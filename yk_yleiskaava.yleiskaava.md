@@ -8,9 +8,9 @@ kaavan_ulkorajaus              | geometry(MultiPolygonZ,3878) |  Monikulmio (pol
 vaihtoehtoinen_nimi            | character varying            |  Vaihtoehtoinen nimi, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)          |          |
 vireilletulopvm                | date                         |  Kaavan vireilletulopäivämäärä, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)          |          |
 voimaantulopvm                 | date                         |  Päivämäärä, kun kaavasta on tullut lainvoimainen         |          |
-kumoamispvm                    | date                         |  , [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)         |          |
-version_alkamispvm             | date                         |  , [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)         |          |
-version_loppumispvm            | date                         |  , [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)        |          |
+kumoamispvm                    | date                         |  Kumoamispäivämäärä, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)         |          |
+version_alkamispvm             | date                         |  Version alkamispäiväämärä, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)         |          |
+version_loppumispvm            | date                         |  Version loppumispäivämäärä, [INSPIRE-direktiivistä](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10567)        |          |
 muokkaaja                      | character varying            |  Henkilö, joka on luonut merkinnän tähän tauluun tai muokannut sitä         |          |
 nro                            | character varying            |  Kaavan ykslöivä tunnus, esim. yk049         |          |
 oikeusvaikutus                 | boolean                      |  Kaava on oikeusvaikutteinen, jos arvo on tosi         |          |
