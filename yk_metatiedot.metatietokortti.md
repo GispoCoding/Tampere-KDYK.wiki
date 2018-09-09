@@ -16,4 +16,4 @@ jakelutiedot                         | character varying |  "Tietoaineiston jake
 yllapitotiedot                       | character varying |  "Tietoaineiston ja metatiedon ylläpitoa koskevien tietojen kuvailu"      |
 kattavuustiedot                      | character varying |  "Sijainnillisen ja ajallisen kattavuuden kuvailu"      |
 viitetiedot_ja_vastuullinen_osapuoli | character varying |  "Resurssin standardinmukaiset viitetiedot, mukaan lukien vastuullisen osapuolen kuvailu"      |
-id_yleiskaava                        | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon metatietokortti-rivi liityy      |
+id_yleiskaava                        | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon metatietokortti-taulun rivi liityy      |
