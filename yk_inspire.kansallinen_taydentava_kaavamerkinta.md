@@ -1,0 +1,1 @@
+Taulu kansallinen_taydentava_kaavamerkinta perustuu INSPIRE:n [INSPIRE:n HILUCS Presence - Union](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10556) -objektiin ja sitä voidaan käyttää, jos kaavaobjektilla on useita kansallisia täydentäviä kaavamerkintä luokkia.
