@@ -1,4 +1,4 @@
-INSPIRE-koodiluettelorekisterin [http://inspire.ec.europa.eu/codelist/SupplementaryRegulationValue](http://inspire.ec.europa.eu/codelist/SupplementaryRegulationValue)-koodiarvojen mukaan määritellyt rivit.
+INSPIRE-koodiluettelorekisterin [SupplementaryRegulationValue](http://inspire.ec.europa.eu/codelist/SupplementaryRegulationValue)-koodiarvojen mukaan määritellyt rivit.
 
 Sarake |      Tyyppi       | Kuvaus | Vaadittu
 --------|-------------------|--------|----------
