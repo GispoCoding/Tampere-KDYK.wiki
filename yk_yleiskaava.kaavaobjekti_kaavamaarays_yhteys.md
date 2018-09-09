@@ -1,7 +1,7 @@
-Connects zoning elements/supplementary regulations/other objects to the regulations. There can be many to many connections and therefore this table is needed.
+Yhdistää kaavamääräykset kaavaobjekteihin. Tämä taulu tarvitaan, koska kaavamääräys voi liittyä moneen kaavaobjektiin ja kaavaobjketiin voi liittyä useita kaavamääräyksiä.
 
-Column      | Type | Description | Nullable | Default
------------------|------|-----------|----------|---------
-id              | uuid | e.g. 0079e638-2bb0-ee48-a15d-e560e3720622          | not null |
-id_kaavaobjekti | uuid | Foreign key that identifies the zoning element/supplementary regulation/other object that is in relation with the regulation identified with the id_kaavamaarays foreign key       |          |
-id_kaavamaarays | uuid | Foreign key that identifies the regulation that is in relation with the zoning element/supplementary regulation/other object identified with the id_kaavaobjekti foreign key          |          |
+Sarake         | Tyyppi | Kuvaus | Vaadittu
+-----------------------|--------|--------|----------
+id                    | uuid   |  Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622.     | kyllä
+id_kaavamaarays | uuid | Vierasavain taulun yk_yleiskaava.kaavamaarays riviin, joka yhdistetään tiettyyn yk_yleiskaava.kaavaobjekti_alue/piste/viiva-taulun riviin id_kaavaobjekti_alue/piste/viiva-vierasavaimella          |          
+id_kaavaobjekti_alue/piste/viiva | uuid | Vierasavain taulun yk_yleiskaava.kaavaobjekti_alue/piste/viiva-taulun riviin, joka yhdistetään tiettyyn yk_yleiskaava.kaavamaarays-taulun riviin id_kaavamaarays-vierasavaimella | 
