@@ -1,0 +1,6 @@
+Taulun sitova_kaavaobjekti avulla yhdistetään sidonnaisuuteen liittyvä kaavaobjekti tiettyyn sidonaisuus-taulun riviin. Mahdollistaa kaavaobjekti_alue/viiva/piste-taulun ja sidonnaisuus-taulun väliset monen-suhde-moneen relaatiot.
+
+Sarake         | Tyyppi | Kuvaus | Vaadittu
+-----------------------|--------|--------|----------
+id                    | uuid   | Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622. Voidaan QGIS:ssä antaa automaattisesti attribuuttilomake-toiminnon avulla.       | kyllä
+id_kaavaobjekti_alue/viiva/piste | uuid | Vierasavain taulun yk_yleiskaava.kaavaobjekti_alue/piste/viiva-taulun riviin, johon tietyn sidonnaisuus-taulun rivi liityy. |
