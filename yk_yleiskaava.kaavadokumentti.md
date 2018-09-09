@@ -12,4 +12,4 @@ spesifinen_referenssi            | character varying |   Voidaan käyttää anta
 kartta_dokumentin_uri            | character varying |  [INSPIRE:n Official Documentation](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10574)-taulusta      |
 selostus_dokumentin_uri          | character varying |   [INSPIRE:n Official Documentation](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10574)-taulusta     |
 vaikutusarviointi_dokumentin_uri | character varying |  [INSPIRE:n Official Documentation](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action?objectDetailId=10574)-taulusta      |
-id_yleiskaava                    | uuid              |   Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon tämä yleismääräys liityy     |
+id_yleiskaava                    | uuid              |   Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon kaavadokumentti-taulun rivi liityy     |
