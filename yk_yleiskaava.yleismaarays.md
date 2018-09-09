@@ -2,7 +2,7 @@ Tiettyyn yleiskaavaan liittyvä yleismääräys.
 
 Sarake         |      Tyyppi       | Kuvaus | Vaadittu
 -----------------------|-------------------|--------|----------
-id                    | uuid              |   Esim. 0079e638-2bb0-ee48-a15d-e560e3720622     | kyllä
+id                    | uuid              |   Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622     | kyllä
 nimi                  | character varying |   Voidaan käyttää, jos yleismääräys halutaan nimetä     | 
 lyhenne               | character varying |   Voidaan käyttää, jos nimelle halutaan lyhenne     | 
 maaraysteksti         | character varying |   Laillisesti sitova määräyksen teksti     | 
