@@ -9,4 +9,4 @@ taustakarttapvm         | date              | INSPIRE:n [background Map Date](ht
 taustakartta_referenssi | character varying |  Voidaan käyttää antamaan viitetieto      |
 rajapinta_uri           | character varying |  Voidaan käyttää, jos taustakartta on esimerkiksi WMS-rajapinnan kautta saatavilla      |
 vain_suunnittelu        | boolean           |  Voidaan antaa tosi-arvo, jos taustakarttaa käytetään vain suunnitelun apuna eikä oikeusvaikutteisissa julkaisuissa      |
-id_yleiskaava           | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon tämä yleismääräys liityy      |
+id_yleiskaava           | uuid              |  Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon taustakartta-taulun rivi liityy      |
