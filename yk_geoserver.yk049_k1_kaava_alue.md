@@ -14,4 +14,4 @@ nro                    | character varying |  yk_yleiskaava.yleiskaava-taulusta 
 ym_nimi                | character varying |  yk_yleiskaava.yleismaarays -taulusta      |
 maaraysteksti          | character varying |  yk_yleiskaava.yleismaarays -taulusta      |
 linkki                 | character varying |  yk_yleiskaava.yleismaarays -taulusta      |
-teema                  | character varying |  yk_kuvaustekniikka.teema      |
+teema                  | character varying |  Teeman nimi yk_kuvaustekniikka.teema -taulusta     |
