@@ -1,19 +1,19 @@
-Each row is a regulation for a spatial plan object or objects.
+Jokaista kaavamääräystä vastaa yksi rivi yk_yleiskaava.kaavamaarays-taulussa.
 
-Column         |       Type        | Description | Nullable | Default
------------------------|-------------------|-----------|----------|---------
-id                    | uuid              | e.g. 0079e638-2bb0-ee48-a15d-e560e3720622          | not null |
-nimi                  | character varying | Should be name for the regulation. May be used at least when importing existing data.          |          |
-lyhenne               | character varying | Regulation name abbreviation. May be used at least when importing existing data.          |          |
-maaraysteksti         | character varying | Regulation text. May be used at least when importing existing data.          |          |
-kuvaus                | character varying | Description. May be used at least when importing existing data.          |          |
-diaari_nro            | character varying | Diary number that is given in a planning process meeting          |          |
-voimaantulopvm        | date              | Date entered into force. From INSPIRE          |          |
-kumoamispvm           | date              | Date repealed. From INSPIRE          |          |
-taso                  | character varying | Level. From INSPIRE          |          |
-viite                 | character varying | Journal citation. From INSPIRE          |          |
-paivays               | date              | Date. From INSPIRE         |          |
-linkki                | character varying | Link. From INSPIRE          |          |
-spesifinen_referenssi | character varying | Specific reference. From INSPIRE          |          |
-kaavamaarays_url      | character varying | An URL where the regulation is described. May be used at least when importing existing data.          |          |
-huomio                | character varying | A note. May be used at least when importing existing data.          |          |
+Sarake |       Typpi | Kuvaus | Vaadittu
+-----------------------|-------------------|-----------|----------
+id                    | uuid              | Uniikki ID tietokannassa, esim. 0079e638-2bb0-ee48-a15d-e560e3720622          | Kyllä |
+nimi                  | character varying | Voidaan käyttää, jos halutaan antaa kaavamääräykselle nimi.          |          |
+lyhenne               | character varying | Voidaan käyttää, jos halutaan antaa kaavamääräyksen nimelle lyhenne.          |          |
+maaraysteksti         | character varying | Kaavamääräyksen laillisesti sitova teksti.          |          |
+kuvaus                | character varying | Voidaan käyttää, jos halutaan antaa ei-laillisesti sitova kuvaus          |          |
+diaari_nro            | character varying | Diaarinumero annetaan suunnitteluprosessiin liittyvässä kokouksessa          |          |
+voimaantulopvm        | date              | Kaavamääräyksen voimaantulopäivämäärä. [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)          |          |
+kumoamispvm           | date              | Kaavamääräyksen kumoamispäivämäärä. [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)          |          |
+taso                  | character varying | [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)         |          |
+viite                 | character varying |  [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)          |          |
+paivays               | date              | [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)         |          |
+linkki                | character varying | [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)          |          |
+spesifinen_referenssi | character varying | [INSPIRE-direktiivin LegislationCitation-taulusta](http://inspire-regadmin.jrc.ec.europa.eu/dataspecification/ScopeObjectDetail.action;jsessionid=F013E34AFF74FB743F446441269864CD?objectDetailId=9615)          |          |
+kaavamaarays_url      | character varying | Voidaan käyttää, jos kaavamääräys löytyy jonkin URL-osoitteen kautta. Voi vastata saraketta linkki, mutta eri muodossa. Esimerkiksi: https://www.tampere.fi/asuminen-ja-ymparisto/kaavoitus/yleiskaavoitus/voimassa-olevat-yleiskaavat/kantakaupungin-yleiskaava-2040/kartta-1.html#ohjeellinenkeskuspuistoverkostonkehittamistarve-alue          |          |
+huomio                | character varying | Voidaan käyttää, jos halutaan tallentaa huomio määräykseen liityen          |          |
