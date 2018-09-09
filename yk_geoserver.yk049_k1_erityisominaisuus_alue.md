@@ -35,4 +35,4 @@ maaraysteksti         | character varying |  Laillisesti sitova määräysteksti
 m_kuvaus              | character varying |  yk_yleiskaava.kaavamaarays-taulusta      |
 m_linkki              | character varying |  yk_yleiskaava.kaavamaarays-taulusta      |
 m_huomio              | character varying |   yk_yleiskaava.kaavamaarays-taulusta     |
-teema                 | character varying |   Teeman nimi yk_kuvaustekniikka.teema -taulusta   |
+teema                 | character varying |   Teeman nimi, yk049_k1, yk_kuvaustekniikka.teema -taulusta   |
