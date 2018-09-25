@@ -6,7 +6,7 @@ Welcome! Please, see the table of contents on the further descriptions of the pl
 
 ## Tietomallin skeemat
 
-Nämä skeema-kuvaukset on tuotettu Sanna Jokelan, Gispo, toimesta.
+Nämä skeema-kuvaukset on tuotettu Sanna Jokelan, Gispo Oy, toimesta.
 
 ### yk_yleiskaava
 
