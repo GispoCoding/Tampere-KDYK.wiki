@@ -1,12 +1,12 @@
 # Avoimen yleiskaavan tietomallin taulujen ja taulun kenttien kuvaukset
 
-Tervetuloa! Avoimen yleiskaavan tietomallin taulujen ja kenttien kuvaukset löytyvät sivussa olevien linkkien kautta.
+Tervetuloa! 
+
+Alla olevat skeema-kuvaukset on tuotettu Sanna Jokelan, Gispo Oy, toimesta. Avoimen yleiskaavan tietomallin taulujen ja kenttien kuvaukset löytyvät sivussa olevien linkkien kautta. Tietokannan taulujen ja kenttien kuvaukset on tuottanut Erno Mäkinen, Gispo Oy. Kuvauksien tuottamiseen syötteitä on saatu Tampereen kaupungin työntekijöiden kanssa tehdystä yhteistyöstä.
 
 Welcome! Please, see the table of contents on the further descriptions of the planned land use database model tables (in Finnish).
 
 ## Tietomallin skeemat
-
-Nämä skeema-kuvaukset on tuotettu Sanna Jokelan, Gispo Oy, toimesta.
 
 ### yk_yleiskaava
 
