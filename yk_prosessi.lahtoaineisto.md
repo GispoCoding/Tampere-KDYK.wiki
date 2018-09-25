@@ -6,5 +6,5 @@ id              | uuid              |   Uniikki ID tietokannassa, esim. 0079e638
 nimi            | character varying |   Lähtöaineiston nimi     |
 lahde           | character varying |   Lähtöaineiston lähde, esim. YM     |
 kuvaus          | character varying |   Lähtöaineiston kuvaus     |
-linkitys_tyyppi | yk_prosessi.linkitys_tyyppi      |  Vaihtoehtoisia arvoja voidaan luoda lisää, mutta 9.9.2018 mahdolliset arvot: 'tre_selma', 'tre_donna', 'tre_facta', 'tre_vasara', 'tre_iris', 'tre_siiri', 'mml', 'mil', 'maakuntien_liitto', 'tukes', 'museovirasto', 'syke', 'like', 'luke'      |
+linkitys_tyyppi | yk_prosessi.linkitys_tyyppi      |  Vaihtoehtoisia arvoja voidaan luoda lisää ja olemassaolevia muokata, mutta 9.9.2018 mahdolliset arvot: 'tre_selma', 'tre_donna', 'tre_facta', 'tre_vasara', 'tre_iris', 'tre_siiri', 'mml', 'mil', 'maakuntien_liitto', 'tukes', 'museovirasto', 'syke', 'like', 'luke'      |
 linkki_data     | character varying |   Linkin tyypin mukainen data, voisi olla esim. URL: http://siiri.tampere.fi/displayObject.do?uri=http://www.profium.com/archive/ArchivedObject-8EE3909A-B8F8-5B56-964B-4394DCAC9722     |
