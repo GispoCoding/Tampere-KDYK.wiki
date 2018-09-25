@@ -1,4 +1,4 @@
-# Avoimen yleiskaavan tietomallin taulujen ja taulun kenttien kuvaukset
+# Avoimen yleiskaavan tietomallin skeemojen, taulujen ja taulun kenttien kuvaukset
 
 Tervetuloa! 
 
