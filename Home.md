@@ -10,7 +10,7 @@ Welcome! Please, see the table of contents on the further descriptions of the pl
 
 ### yk_yleiskaava
 
-Ydinskeema yk_yleiskaava sisältää esimerkiksi yleiskaava- ja kaavaobjekti_- sekä kaavamaarays -taulut. Kaavakohteet on jaettu pisteisiin, viivoihin ja alueisiin. Aluetaulu sisältää siis aluevaraukset sekä erilaiset osa-aluemerkinnät. Skeeman taulujen muotoiluun on vaikuttanut  kaavoitustyön tarpeet,  INSPIRE-vaatimukset ja Tampereen olemassa oleva kaava-aineisto.
+Ydinskeema yk_yleiskaava sisältää esimerkiksi yleiskaava- ja kaavaobjekti_- sekä kaavamaarays -taulut. On luotu myös [2018-12-13-sqlviews.sql-skripti](https://github.com/GispoCoding/Tampere-KDYK/blob/master/database_model/2018-12-13-sqlviews.sql), jolla saadaan luotua erilaisia näkymiä, jotka tallentaan tämän skeeman alle vaikka ne eivät näykään tietomallikaavioissa. Kaavakohteet on jaettu pisteisiin, viivoihin ja alueisiin. Aluetaulu sisältää siis aluevaraukset sekä erilaiset osa-aluemerkinnät. Skeeman taulujen muotoiluun on vaikuttanut  kaavoitustyön tarpeet,  INSPIRE-vaatimukset ja Tampereen olemassa oleva kaava-aineisto.
 
 ### yk_metatiedot
 
