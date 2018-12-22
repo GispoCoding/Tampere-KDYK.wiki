@@ -1,0 +1,1 @@
+Kaikkien aluemaisten kaavakohteiden, paitsi täydentävien kaavamerkintöjen, käytössä olevat kaavamääräykset koostettuna yhteen näkymään.
