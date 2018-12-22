@@ -1,0 +1,1 @@
+Kaikkien pistemäisten kaavakohteiden käytössä olevat kaavamääräykset koostettuna yhteen näkymään.
