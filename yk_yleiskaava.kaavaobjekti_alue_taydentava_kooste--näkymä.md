@@ -1,0 +1,1 @@
+Näkymä, joka kerää aluemaisilla, mutta vain täydentävillä kaavamerkintäkaavaobjekteilla olevien kaavamääräysten otsikot yhteen, että näkymässä kunkin kaavamääräyksen otsikon kanssa näytetään myös minkä teeman kanssa se on käytössä.
