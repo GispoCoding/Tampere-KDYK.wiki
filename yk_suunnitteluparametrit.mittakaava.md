@@ -8,4 +8,4 @@ minimi                       | smallint | Yleiskaavaan tai kaavaobjektiin liitty
 maksimi                      | smallint | Yleiskaavaan tai kaavaobjektiin liittyvä maksimi-mittakaava       |
 suunnittelijalle_tarkoitettu | boolean  | Arvo on tosi, jos mittakaava-taulun rivi on suunnittelijaa varten       |
 id_yleiskaava                | uuid     | Vierasavain yk_yleiskaava.yleiskaava-tauluun, joka määrittelee yleiskaavan, johon mittakaava-taulun rivi liityy       |
-id_kaavaobjekti_alue/viiva/piste | uuid | Mahdollinen vierasavain yk_yleiskaava.kaavaobjekti_alue/viiva/piste-tauluun, joka määrittelee kaavaobjektin, johon mittakaava-taulun rivi liityy
+id_kaavaobjekti_alue / id_kaavaobjekti_alue_taydentava / id_kaavaobjekti_viiva / id_kaavaobjekti_piste | uuid | Mahdollinen vierasavain yk_yleiskaava.kaavaobjekti_alue / kaavaobjekti_alue_taydentava / kaavaobjekti_viiva / kaavaobjekti_piste-tauluun, joka määrittelee kaavaobjektin, johon mittakaava-taulun rivi liityy
