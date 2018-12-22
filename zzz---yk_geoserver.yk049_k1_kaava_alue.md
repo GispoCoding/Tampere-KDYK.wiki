@@ -1,3 +1,4 @@
+**NOTE: Not in the database model anymore**
 
 Visualisointia varten tehty näkymä, joka yhdistää tietoja tauluista yk_yleiskaava.yleiskaava, yk_yleiskaava.yleismaarays ja yk_kuvaustekniikka.teema testiaineiston yleiskaavalle, jonka nro on yk049, joka on kartta 1:n teemalle, ja jonka teeman nimi on yk049_k1.
 
