@@ -1,3 +1,5 @@
+**NOTE: Not in the database model anymore**
+
 Visualisointia varten tehty näkymä, joka yhdistää tietoja tauluista yk_yleiskaava.kaavaobjekti_alue, yk_yleiskaava.kaavamaarays ja yk_kuvaustekniikka.teema testiaineiston aineistolle, jonka teema on yk049_k1 ja jonka alkup. taulun nimi on k1_erityisominaisuus_polygon.
 
 Sarake         |      Tyyppi       | Kuvaus
