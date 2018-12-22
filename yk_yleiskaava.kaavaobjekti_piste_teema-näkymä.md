@@ -1,0 +1,1 @@
+Koostaa yhteen näkymään kaikki pistemäisten kaavaobjektien tiedot yhdessä teeman nimien ja teeman kuvausten kanssa, jos teema on käytössä pistemäisten kaavabojektien kanssa. 
