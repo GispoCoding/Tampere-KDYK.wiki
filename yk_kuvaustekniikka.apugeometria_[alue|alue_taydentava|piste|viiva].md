@@ -8,4 +8,4 @@ nimi                  | character varying | Apugeometrian nimi       |
 selitys               | character varying | Apugeometrian nimeä tarkempi selitys     |
 id_teema              | uuid              | Vierasavain yk_kuvaustekniikka.teema-taulun riviin, johon apugeometria liittyy     |
 rotaatio              | real              | Voidaan kääntää, jos apugeometriaa on tarvetta kääntää      |
-id_kaavaobjekti_alue/viiva/piste  | uuid              | Vierasavain yk_yleiskaava.kaavaobjekti_alue/piste/viiva-taulun riviin, johon apugeometria liittyy       |
+id_kaavaobjekti_alue / id_kaavaobjekti_alue_taydentava / id_kaavaobjekti_viiva / id_kaavaobjekti_piste  | uuid              | Vierasavain yk_yleiskaava.kaavaobjekti_alue / kaavaobjekti_alue_taydentava / kaavaobjekti_piste / kaavaobjekti_viiva-taulun riviin, johon apugeometria liittyy       |
