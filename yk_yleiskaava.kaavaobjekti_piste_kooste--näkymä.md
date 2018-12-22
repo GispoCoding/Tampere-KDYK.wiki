@@ -1,1 +1,1 @@
-Näkymä, joka kerää pistemäisillä kaavaobjekteilla olevien kaavamääräysten otsikot yhteen, että näkymässä kunkin kaavamääräyksen otsikon kanssa näytetään myös minkä teeman kanssa se on käytössä.
+Näkymä, joka kerää pistemäisillä kaavaobjekteilla olevien kaavamääräysten otsikot yhteen siten, että näkymässä kunkin kaavamääräyksen otsikon kanssa näytetään myös minkä teeman kanssa se on käytössä.
