@@ -29,3 +29,4 @@ id_kansallinen_prosessin_vaihe | uuid                         |  Vierasavain kan
 id_kansallinen_kaavatyyppi     | uuid                         |  Vierasavain [INSPIRE-koodilistan PlanTypeNameValue-koodiin](http://inspire.ec.europa.eu/codelist/PlanTypeNameValue/PlanTypeNameValue.fi.html), joka ilmaisee kansallisen kaavatyypin. Voidaan käyttää, kun Ympäristöministeriö on saanut määrittelyn valmiiksi         |          |
 id_prosessin_vaihe             | uuid                         |  Vierasavain [INSPIRE-koodilistan ProcessStepGeneralValue-koodiin](http://inspire.ec.europa.eu/codelist/ProcessStepGeneralValue), joka ilmaisee kaavoitusprosessin vaiheen        |          |
 id_kaavoitusprosessin_tila     | uuid              |    Vierasavain Tampereen kaupungin kaavoitusprosessin vaiheen ilmaisevaan koodiin.    |
+viimeksi_muokattu     | trigger              |    Aiheuttaa version_alkamispvm-kentän päivityksen, kun käyttäjä päivittää taulun rivin tietoja    |
