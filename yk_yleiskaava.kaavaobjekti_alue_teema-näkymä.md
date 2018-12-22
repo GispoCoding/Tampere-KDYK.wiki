@@ -1,0 +1,1 @@
+Koostaa yhteen näkymään kaikki aluemaisten kaavaobjektien tiedot, paitsi täydentävien kaavamerkintöjen, yhdessä teeman nimien ja teeman kuvausten kanssa, jos teema on käytössä aluemaisten kaavabojektien kanssa.
