@@ -1,0 +1,1 @@
+Kaikkien viivamaisten kaavakohteiden käytössä olevat kaavamääräykset koostettuna yhteen näkymään.
