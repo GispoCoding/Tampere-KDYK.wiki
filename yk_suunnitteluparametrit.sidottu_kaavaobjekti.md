@@ -1,4 +1,4 @@
-Taulun sidottu_kaavaobjekti avulla yhdistetään sidonnaisuuteen liittyvä kaavaobjekti tiettyyn sidonaisuus-taulun riviin. Mahdollistaa kaavaobjekti_alue/viiva/piste-taulun ja sidonnaisuus-taulun väliset monen-suhde-moneen relaatiot.
+Taulun sidottu_kaavaobjekti avulla yhdistetään sidonnaisuuteen liittyvä kaavaobjekti tiettyyn sidonaisuus-taulun riviin. Mahdollistaa kaavaobjekti_alue / kaavaobjekti_alue_taydentava / kaavaobjekti_viiva / kaavaobjekti_piste-taulun ja sidonnaisuus-taulun väliset monen-suhde-moneen relaatiot.
 
 Sarake         | Tyyppi | Kuvaus | Vaadittu
 -----------------------|--------|--------|----------
