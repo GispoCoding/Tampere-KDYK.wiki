@@ -1,4 +1,4 @@
-INSPIRE-direktiivin mukainen kansallisesti määritelty kaavatyyppien lista. Ympäristöministeriö määrittelee Suomessa.
+INSPIRE-direktiivin mukainen kansallisesti määritelty kaavatyyppien lista. Ympäristöministeriö määrittelee Suomessa. Koodien mahdolliset arvot lueteltu osoitteessa: https://koodistot.suomi.fi/codescheme;registryCode=jhs;schemeCode=Kaavatyypit
 
 Sarake |      Tyyppi       | Kuvaus | Vaadittu
 --------|-------------------|--------|----------
