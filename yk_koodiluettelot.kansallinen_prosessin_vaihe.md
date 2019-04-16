@@ -1,4 +1,4 @@
-INSPIRE-direktiivin mukainen kansallisesti määritelty koodiluettelo kaavoitusprosessin vaiheista. Ympäristöministeriö määrittelee Suomessa.
+INSPIRE-direktiivin mukainen kansallisesti määritelty koodiluettelo kaavoitusprosessin vaiheista. Ympäristöministeriö määrittelee Suomessa. Koodien mahdolliset arvot lueteltu osoitteessa: https://koodistot.suomi.fi/codescheme;registryCode=jhs;schemeCode=Kaavoitusprosessinvaiheet
 
 Sarake |      Tyyppi       | Kuvaus | Vaadittu
 --------|-------------------|--------|----------
